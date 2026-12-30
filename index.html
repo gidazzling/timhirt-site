@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Timhirt: study app for ASTU students</title>
+<meta name="description" content="Timhirt is an offline-first study app with notes, flashcards and practice exams for ASTU students.">
+<style>
+  :root {
+    --bg: #f7f9fb;
+    --ink: #14202b;
+    --muted: #4d5f6e;
+    --line: #d5dee6;
+    --accent: #0f5c7a;
+    --panel: #ffffff;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0f1a22;
+      --ink: #e7eef3;
+      --muted: #a2b3c0;
+      --line: #263845;
+      --accent: #6cc3e3;
+      --panel: #15232d;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font: 17px/1.6 "Segoe UI", system-ui, -apple-system, Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+  main { max-width: 42rem; margin: 0 auto; padding: 3.5rem 1.25rem 4rem; }
+  h1 { font-size: 2.6rem; line-height: 1.1; margin: 0 0 .6rem; letter-spacing: -0.02em; }
+  h2 { font-size: 1.25rem; margin: 2.4rem 0 .6rem; }
+  p { margin: 0 0 1rem; max-width: 38rem; }
+  .lead { font-size: 1.2rem; color: var(--muted); }
+  ul { padding-left: 1.2rem; margin: 0 0 1rem; }
+  li { margin-bottom: .45rem; }
+  .subjects { border: 1px solid var(--line); background: var(--panel); border-radius: 6px; padding: 1rem 1.25rem; }
+  .subjects p { margin: 0 0 .35rem; }
+  a { color: var(--accent); text-underline-offset: 3px; }
+  a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+  footer { border-top: 1px solid var(--line); margin-top: 3rem; padding-top: 1.25rem; color: var(--muted); font-size: .95rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Timhirt</h1>
+  <p class="lead">A study app that works without internet. Read notes, review flashcards and practise exam questions for your ASTU courses.</p>
+
+  <h2>What you can do</h2>
+  <ul>
+    <li>Read chapter notes with formulas, worked examples and common mistakes.</li>
+    <li>Review flashcards for each chapter.</li>
+    <li>Take timed practice exams and read a worked explanation for every question.</li>
+    <li>Find the topics you get wrong and practise them again.</li>
+    <li>Download a pack once, then study offline.</li>
+  </ul>
+
+  <h2>Courses</h2>
+  <div class="subjects">
+    <p>Applied Mathematics I</p>
+    <p>General Chemistry</p>
+    <p>General Physics</p>
+    <p>Logic</p>
+  </div>
+
+  <h2>Your privacy</h2>
+  <p>Timhirt keeps your downloaded packs and study progress on your own device. Read the full <a href="privacy.html">privacy policy</a>.</p>
+
+  <footer>
+    <p>Questions or feedback: <a href="mailto:gidazzling@gmail.com">YOUR_EMAIL</a></p>
+  </footer>
+</main>
+</body>
+</html>
